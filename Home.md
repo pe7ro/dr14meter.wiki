@@ -6,6 +6,7 @@ It is a further support and development of dr14_tmeter.
 ### Pages
 
 - [Decoding audio](Decoding): how files become samples
+- [Measuring DR](Measuring-DR): how DR is computed from the samples
 - [Multichannel DR](Multichannel-DR): how 5.1 and other multichannel files are measured
 
 ### Basic usage:
