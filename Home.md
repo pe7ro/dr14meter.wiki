@@ -3,6 +3,11 @@
 It is a command-line tool for computing the dynamic range of your music, following the procedure described by the Pleasurize Music Foundation. 
 It is a further support and development of dr14_tmeter. 
 
+### Pages
+
+- [Decoding audio](Decoding): how files become samples
+- [Multichannel DR](Multichannel-DR): how 5.1 and other multichannel files are measured
+
 ### Basic usage:
 
 `dr14meter [options] directory/with/music/files`
